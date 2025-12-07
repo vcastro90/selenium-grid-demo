@@ -1,0 +1,19 @@
+{
+  "name": "reto2-selenium-grid",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha ./tests/reliable-chrome-test.js",
+    "test:grid": "cross-env SELENIUM_HUB_URL=http://localhost:4444/wd/hub mocha ./tests/reliable-chrome-test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "mocha": "^11.7.5",
+    "selenium-webdriver": "^4.39.0"
+  }
+}
